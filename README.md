@@ -5,7 +5,7 @@
 
   <p><a href="#catalog">Explore the collection</a> &nbsp; / &nbsp; <a href="#usage">Use a prompt</a> &nbsp; / &nbsp; <a href="#inside">Inside the files</a> &nbsp; / &nbsp; <a href="https://github.com/SailikNanda/ERA-System-Prompts/archive/refs/heads/main.zip">Download ZIP</a></p>
 
-  <img src="assets/readme/collection.svg" width="100%" alt="20 complete personalities. About 5,100 words per prompt. English instructions. Dynamic reply language." />
+  <img src="assets/readme/collection.svg" width="100%" alt="20 complete personalities. About 19,300 words per prompt in plain text. English instructions. Dynamic reply language." />
 </div>
 
 <a id="catalog"></a>
