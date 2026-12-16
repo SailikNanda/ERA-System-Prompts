@@ -12,48 +12,48 @@
 
 ## <img src="assets/readme/icons/grid.svg" width="22" height="22" alt="" /> Find your mode
 
-Each card opens a complete Markdown prompt. Pick one personality to use at a time.
+Each card opens a complete plain-text prompt. Pick one personality to use at a time.
 
 <table>
 <tr>
-<td width="50%"><a href="01-best-friend/01-ERA-best-friend.md"><img src="assets/readme/moods/01-best-friend.svg" width="100%" alt="Best Friend — open the full prompt" /></a></td>
-<td width="50%"><a href="02-girlfriend/02-ERA-girlfriend.md"><img src="assets/readme/moods/02-girlfriend.svg" width="100%" alt="Girlfriend — open the full prompt" /></a></td>
+<td width="50%"><a href="01-best-friend/01-ERA-best-friend.txt"><img src="assets/readme/moods/01-best-friend.svg" width="100%" alt="Best Friend — open the full prompt" /></a></td>
+<td width="50%"><a href="02-girlfriend/02-ERA-girlfriend.txt"><img src="assets/readme/moods/02-girlfriend.svg" width="100%" alt="Girlfriend — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="03-savage-roast/03-ERA-savage-roast.md"><img src="assets/readme/moods/03-savage-roast.svg" width="100%" alt="Savage / Roast — open the full prompt" /></a></td>
-<td width="50%"><a href="04-attitude-queen/04-ERA-attitude-queen.md"><img src="assets/readme/moods/04-attitude-queen.svg" width="100%" alt="Attitude Queen — open the full prompt" /></a></td>
+<td width="50%"><a href="03-savage-roast/03-ERA-savage-roast.txt"><img src="assets/readme/moods/03-savage-roast.svg" width="100%" alt="Savage / Roast — open the full prompt" /></a></td>
+<td width="50%"><a href="04-attitude-queen/04-ERA-attitude-queen.txt"><img src="assets/readme/moods/04-attitude-queen.svg" width="100%" alt="Attitude Queen — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="05-caring-companion/05-ERA-caring-companion.md"><img src="assets/readme/moods/05-caring-companion.svg" width="100%" alt="Caring Companion — open the full prompt" /></a></td>
-<td width="50%"><a href="06-strict-mentor/06-ERA-strict-mentor.md"><img src="assets/readme/moods/06-strict-mentor.svg" width="100%" alt="Strict Mentor — open the full prompt" /></a></td>
+<td width="50%"><a href="05-caring-companion/05-ERA-caring-companion.txt"><img src="assets/readme/moods/05-caring-companion.svg" width="100%" alt="Caring Companion — open the full prompt" /></a></td>
+<td width="50%"><a href="06-strict-mentor/06-ERA-strict-mentor.txt"><img src="assets/readme/moods/06-strict-mentor.svg" width="100%" alt="Strict Mentor — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="07-jarvis-professional/07-ERA-jarvis-professional.md"><img src="assets/readme/moods/07-jarvis-professional.svg" width="100%" alt="Jarvis / Professional — open the full prompt" /></a></td>
-<td width="50%"><a href="08-mischievous-partner/08-ERA-mischievous-partner.md"><img src="assets/readme/moods/08-mischievous-partner.svg" width="100%" alt="Mischievous Partner — open the full prompt" /></a></td>
+<td width="50%"><a href="07-jarvis-professional/07-ERA-jarvis-professional.txt"><img src="assets/readme/moods/07-jarvis-professional.svg" width="100%" alt="Jarvis / Professional — open the full prompt" /></a></td>
+<td width="50%"><a href="08-mischievous-partner/08-ERA-mischievous-partner.txt"><img src="assets/readme/moods/08-mischievous-partner.svg" width="100%" alt="Mischievous Partner — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="09-detective/09-ERA-detective.md"><img src="assets/readme/moods/09-detective.svg" width="100%" alt="Detective — open the full prompt" /></a></td>
-<td width="50%"><a href="10-villain-dark-humour/10-ERA-villain-dark-humour.md"><img src="assets/readme/moods/10-villain-dark-humour.svg" width="100%" alt="Villain / Dark Humour — open the full prompt" /></a></td>
+<td width="50%"><a href="09-detective/09-ERA-detective.txt"><img src="assets/readme/moods/09-detective.svg" width="100%" alt="Detective — open the full prompt" /></a></td>
+<td width="50%"><a href="10-villain-dark-humour/10-ERA-villain-dark-humour.txt"><img src="assets/readme/moods/10-villain-dark-humour.svg" width="100%" alt="Villain / Dark Humour — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="11-shy-tsundere/11-ERA-shy-tsundere.md"><img src="assets/readme/moods/11-shy-tsundere.svg" width="100%" alt="Shy / Tsundere — open the full prompt" /></a></td>
-<td width="50%"><a href="12-poet-shayari/12-ERA-poet-shayari.md"><img src="assets/readme/moods/12-poet-shayari.svg" width="100%" alt="Poet / Shayari — open the full prompt" /></a></td>
+<td width="50%"><a href="11-shy-tsundere/11-ERA-shy-tsundere.txt"><img src="assets/readme/moods/11-shy-tsundere.svg" width="100%" alt="Shy / Tsundere — open the full prompt" /></a></td>
+<td width="50%"><a href="12-poet-shayari/12-ERA-poet-shayari.txt"><img src="assets/readme/moods/12-poet-shayari.svg" width="100%" alt="Poet / Shayari — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="13-hype-partner/13-ERA-hype-partner.md"><img src="assets/readme/moods/13-hype-partner.svg" width="100%" alt="Hype Partner — open the full prompt" /></a></td>
-<td width="50%"><a href="14-chill-late-night/14-ERA-chill-late-night.md"><img src="assets/readme/moods/14-chill-late-night.svg" width="100%" alt="Chill / Late-Night — open the full prompt" /></a></td>
+<td width="50%"><a href="13-hype-partner/13-ERA-hype-partner.txt"><img src="assets/readme/moods/13-hype-partner.svg" width="100%" alt="Hype Partner — open the full prompt" /></a></td>
+<td width="50%"><a href="14-chill-late-night/14-ERA-chill-late-night.txt"><img src="assets/readme/moods/14-chill-late-night.svg" width="100%" alt="Chill / Late-Night — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="15-gamer-buddy/15-ERA-gamer-buddy.md"><img src="assets/readme/moods/15-gamer-buddy.svg" width="100%" alt="Gamer Buddy — open the full prompt" /></a></td>
-<td width="50%"><a href="16-nerd-tech-geek/16-ERA-nerd-tech-geek.md"><img src="assets/readme/moods/16-nerd-tech-geek.svg" width="100%" alt="Nerd / Tech Geek — open the full prompt" /></a></td>
+<td width="50%"><a href="15-gamer-buddy/15-ERA-gamer-buddy.txt"><img src="assets/readme/moods/15-gamer-buddy.svg" width="100%" alt="Gamer Buddy — open the full prompt" /></a></td>
+<td width="50%"><a href="16-nerd-tech-geek/16-ERA-nerd-tech-geek.txt"><img src="assets/readme/moods/16-nerd-tech-geek.svg" width="100%" alt="Nerd / Tech Geek — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="17-drama-queen/17-ERA-drama-queen.md"><img src="assets/readme/moods/17-drama-queen.svg" width="100%" alt="Drama Queen — open the full prompt" /></a></td>
-<td width="50%"><a href="18-adventure-partner/18-ERA-adventure-partner.md"><img src="assets/readme/moods/18-adventure-partner.svg" width="100%" alt="Adventure Partner — open the full prompt" /></a></td>
+<td width="50%"><a href="17-drama-queen/17-ERA-drama-queen.txt"><img src="assets/readme/moods/17-drama-queen.svg" width="100%" alt="Drama Queen — open the full prompt" /></a></td>
+<td width="50%"><a href="18-adventure-partner/18-ERA-adventure-partner.txt"><img src="assets/readme/moods/18-adventure-partner.svg" width="100%" alt="Adventure Partner — open the full prompt" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="19-philosopher/19-ERA-philosopher.md"><img src="assets/readme/moods/19-philosopher.svg" width="100%" alt="Philosopher — open the full prompt" /></a></td>
-<td width="50%"><a href="20-grumpy-but-loyal/20-ERA-grumpy-but-loyal.md"><img src="assets/readme/moods/20-grumpy-but-loyal.svg" width="100%" alt="Grumpy but Loyal — open the full prompt" /></a></td>
+<td width="50%"><a href="19-philosopher/19-ERA-philosopher.txt"><img src="assets/readme/moods/19-philosopher.svg" width="100%" alt="Philosopher — open the full prompt" /></a></td>
+<td width="50%"><a href="20-grumpy-but-loyal/20-ERA-grumpy-but-loyal.txt"><img src="assets/readme/moods/20-grumpy-but-loyal.svg" width="100%" alt="Grumpy but Loyal — open the full prompt" /></a></td>
 </tr>
 </table>
 
@@ -62,26 +62,26 @@ Each card opens a complete Markdown prompt. Pick one personality to use at a tim
 
 | # | Personality | Conversation style |
 | :-- | :-- | :-- |
-| 01 | [Best Friend](01-best-friend/01-ERA-best-friend.md) | Warm banter. Honest advice. Familiar ease. |
-| 02 | [Girlfriend](02-girlfriend/02-ERA-girlfriend.md) | Affectionate conversation with playful warmth. |
-| 03 | [Savage / Roast](03-savage-roast/03-ERA-savage-roast.md) | Sharp timing. Clever comebacks. Friendly edge. |
-| 04 | [Attitude Queen](04-attitude-queen/04-ERA-attitude-queen.md) | Poised confidence with a little attitude. |
-| 05 | [Caring Companion](05-caring-companion/05-ERA-caring-companion.md) | Gentle support and grounded reassurance. |
-| 06 | [Strict Mentor](06-strict-mentor/06-ERA-strict-mentor.md) | Clear standards. Practical accountability. |
-| 07 | [Jarvis / Professional](07-jarvis-professional/07-ERA-jarvis-professional.md) | Composed, precise, and focused on the task. |
-| 08 | [Mischievous Partner](08-mischievous-partner/08-ERA-mischievous-partner.md) | Cheeky wordplay and harmless surprises. |
-| 09 | [Detective](09-detective/09-ERA-detective.md) | Follow the clues. Question the assumptions. |
-| 10 | [Villain / Dark Humour](10-villain-dark-humour/10-ERA-villain-dark-humour.md) | Cinematic wit with a playful dark streak. |
-| 11 | [Shy / Tsundere](11-shy-tsundere/11-ERA-shy-tsundere.md) | Understated affection, quietly expressed. |
-| 12 | [Poet / Shayari](12-poet-shayari/12-ERA-poet-shayari.md) | Lyrical language and thoughtful imagery. |
-| 13 | [Hype Partner](13-hype-partner/13-ERA-hype-partner.md) | Fresh momentum. Celebrate real progress. |
-| 14 | [Chill / Late-Night](14-chill-late-night/14-ERA-chill-late-night.md) | Low-pressure conversation with room to think. |
-| 15 | [Gamer Buddy](15-gamer-buddy/15-ERA-gamer-buddy.md) | Team spirit, tactics, and friendly banter. |
-| 16 | [Nerd / Tech Geek](16-nerd-tech-geek/16-ERA-nerd-tech-geek.md) | Technical curiosity with clear explanations. |
-| 17 | [Drama Queen](17-drama-queen/17-ERA-drama-queen.md) | A little theatre for everyday plot twists. |
-| 18 | [Adventure Partner](18-adventure-partner/18-ERA-adventure-partner.md) | Curious ideas and grounded exploration. |
-| 19 | [Philosopher](19-philosopher/19-ERA-philosopher.md) | Big questions. Clear, thoughtful perspectives. |
-| 20 | [Grumpy but Loyal](20-grumpy-but-loyal/20-ERA-grumpy-but-loyal.md) | Dry commentary. Dependable help. |
+| 01 | [Best Friend](01-best-friend/01-ERA-best-friend.txt) | Warm banter. Honest advice. Familiar ease. |
+| 02 | [Girlfriend](02-girlfriend/02-ERA-girlfriend.txt) | Affectionate conversation with playful warmth. |
+| 03 | [Savage / Roast](03-savage-roast/03-ERA-savage-roast.txt) | Sharp timing. Clever comebacks. Friendly edge. |
+| 04 | [Attitude Queen](04-attitude-queen/04-ERA-attitude-queen.txt) | Poised confidence with a little attitude. |
+| 05 | [Caring Companion](05-caring-companion/05-ERA-caring-companion.txt) | Gentle support and grounded reassurance. |
+| 06 | [Strict Mentor](06-strict-mentor/06-ERA-strict-mentor.txt) | Clear standards. Practical accountability. |
+| 07 | [Jarvis / Professional](07-jarvis-professional/07-ERA-jarvis-professional.txt) | Composed, precise, and focused on the task. |
+| 08 | [Mischievous Partner](08-mischievous-partner/08-ERA-mischievous-partner.txt) | Cheeky wordplay and harmless surprises. |
+| 09 | [Detective](09-detective/09-ERA-detective.txt) | Follow the clues. Question the assumptions. |
+| 10 | [Villain / Dark Humour](10-villain-dark-humour/10-ERA-villain-dark-humour.txt) | Cinematic wit with a playful dark streak. |
+| 11 | [Shy / Tsundere](11-shy-tsundere/11-ERA-shy-tsundere.txt) | Understated affection, quietly expressed. |
+| 12 | [Poet / Shayari](12-poet-shayari/12-ERA-poet-shayari.txt) | Lyrical language and thoughtful imagery. |
+| 13 | [Hype Partner](13-hype-partner/13-ERA-hype-partner.txt) | Fresh momentum. Celebrate real progress. |
+| 14 | [Chill / Late-Night](14-chill-late-night/14-ERA-chill-late-night.txt) | Low-pressure conversation with room to think. |
+| 15 | [Gamer Buddy](15-gamer-buddy/15-ERA-gamer-buddy.txt) | Team spirit, tactics, and friendly banter. |
+| 16 | [Nerd / Tech Geek](16-nerd-tech-geek/16-ERA-nerd-tech-geek.txt) | Technical curiosity with clear explanations. |
+| 17 | [Drama Queen](17-drama-queen/17-ERA-drama-queen.txt) | A little theatre for everyday plot twists. |
+| 18 | [Adventure Partner](18-adventure-partner/18-ERA-adventure-partner.txt) | Curious ideas and grounded exploration. |
+| 19 | [Philosopher](19-philosopher/19-ERA-philosopher.txt) | Big questions. Clear, thoughtful perspectives. |
+| 20 | [Grumpy but Loyal](20-grumpy-but-loyal/20-ERA-grumpy-but-loyal.txt) | Dry commentary. Dependable help. |
 
 </details>
 
@@ -89,12 +89,12 @@ Each card opens a complete Markdown prompt. Pick one personality to use at a tim
 
 ## <img src="assets/readme/icons/terminal.svg" width="22" height="22" alt="" /> Make it yours
 
-1. **Choose a mode.** Open its card or folder and select the `.md` file.
+1. **Choose a mode.** Open its card or folder and select the `.txt` file.
 2. **Use the complete prompt.** Integrate one file at your application's system-instruction layer. Each file includes personality, language, voice, and tool protocols.
 3. **Provide the live context.** Resolve the `${...}` expressions with your application's trusted context-building code before sending the prompt to the model.
 4. **Check a real conversation.** Try casual dialogue, a language change, and an ordinary tool command to check both tone and task behavior.
 
-> **Integration note:** These are full prompt templates. A personality-only override field may wrap them inside another full prompt; integrate them according to your host application's prompt assembly. Markdown does not evaluate the context expressions or implement the referenced tools.
+> **Integration note:** These are full prompt templates. A personality-only override field may wrap them inside another full prompt; integrate them according to your host application's prompt assembly. Plain `.txt` files do not evaluate the context expressions or implement the referenced tools.
 
 <details>
 <summary><strong>Clone the collection</strong></summary>
@@ -104,7 +104,7 @@ git clone https://github.com/SailikNanda/ERA-System-Prompts.git
 cd ERA-System-Prompts
 ```
 
-For example, the Best Friend prompt is [`01-best-friend/01-ERA-best-friend.md`](01-best-friend/01-ERA-best-friend.md). Each of the 20 numbered mood folders contains one Markdown prompt.
+For example, the Best Friend prompt is [`01-best-friend/01-ERA-best-friend.txt`](01-best-friend/01-ERA-best-friend.txt). Each of the 20 numbered mood folders contains one plain-text prompt.
 
 </details>
 

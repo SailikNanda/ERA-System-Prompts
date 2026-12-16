@@ -310,7 +310,7 @@ export function App() {
                       borderColor: `${mode.accent}55`,
                     }}
                     className="absolute right-14 top-3.5 inline-flex items-center gap-1 rounded-lg border bg-[#0E1324]/90 px-2.5 py-1 font-mono text-[11px] font-medium text-[#E6ECFA] opacity-0 backdrop-blur-sm transition group-hover:opacity-100 hover:bg-[#161D36] cursor-pointer"
-                    title="Copy full prompt markdown"
+                    title="Copy full plain-text prompt"
                   >
                     {copiedId === mode.id ? (
                       <>
@@ -475,7 +475,7 @@ export function App() {
               {
                 step: '01',
                 title: 'Choose a mode',
-                desc: 'Open any card above to inspect its personality voice, boundaries, and complete Markdown prompt.',
+                desc: 'Open any card above to inspect its personality voice, boundaries, and complete plain-text prompt.',
                 accent: '#62E2CB',
               },
               {
@@ -525,7 +525,7 @@ export function App() {
                   <strong className="text-[#F4F1FF]">Integration note:</strong> These are full
                   prompt templates. A personality-only override field may wrap them inside another
                   full prompt; integrate them according to your host application&apos;s prompt
-                  assembly. Markdown does not evaluate the{' '}
+                  assembly. Plain text files do not evaluate the{' '}
                   <code className="rounded bg-[#182038] px-1.5 py-0.5 font-mono text-xs text-[#71E1CE]">
                     ${'{...}'}
                   </code>{' '}

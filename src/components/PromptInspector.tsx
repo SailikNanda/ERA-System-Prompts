@@ -81,7 +81,7 @@ export const PromptInspector: React.FC<PromptInspectorProps> = ({
   };
 
   const handleDownload = () => {
-    const blob = new Blob([effectiveMarkdown], { type: 'text/markdown;charset=utf-8' });
+    const blob = new Blob([effectiveMarkdown], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
@@ -182,10 +182,10 @@ export const PromptInspector: React.FC<PromptInspectorProps> = ({
               type="button"
               onClick={handleDownload}
               className="inline-flex items-center gap-1.5 rounded-lg border border-[#2E3856] bg-[#171F38] px-3 py-1.5 text-xs font-medium text-[#D5DBEC] transition hover:border-[#46547F] hover:text-white cursor-pointer"
-              title="Download .md file"
+              title="Download .txt file"
             >
               <Download className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">.md</span>
+              <span className="hidden sm:inline">.txt</span>
             </button>
 
             <button
